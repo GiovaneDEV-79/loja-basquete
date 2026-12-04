@@ -1,41 +1,25 @@
-const produtos = [
-  {
-    nome: "Bola de Basquete",
-    preco: 180,
-    imagem: "imagens/bola.jpg"
-  },
-  {
-    nome: "Tênis de Basquete",
-    preco: 550,
-    imagem: "imagens/tenis.jpg"
-  },
-  {
-    nome: "Camisa Regata",
-    preco: 130,
-    imagem: "imagens/camisa.jpg"
-  },
-  {
-    nome: "Cesta de Basquete",
-    preco: 320,
-    imagem: "imagens/cesta.jpg"
-  }
+const servicos = [
+  { nome: "Treino Individual", preco: 80, imagem: "imagens/treino.jpg" },
+  { nome: "Aula em Grupo", preco: 50, imagem: "imagens/grupo.jpg" },
+  { nome: "Preparação Física", preco: 100, imagem: "imagens/fisico.jpg" },
+  { nome: "Análise de Jogo", preco: 70, imagem: "imagens/analise.jpg" }
 ];
 
-// Cria um card reutilizável para cada produto
-function criarCard(produto) {
+// Cria um card reutilizável para cada serviço
+function criarCard(servico) {
   const card = document.createElement("article");
   card.className = "card";
 
   const imagem = document.createElement("img");
-  imagem.src = produto.imagem;
-  imagem.alt = produto.nome;
+  imagem.src = servico.imagem;
+  imagem.alt = servico.nome;
 
   const nome = document.createElement("h3");
-  nome.textContent = produto.nome;
+  nome.textContent = servico.nome;
 
   const preco = document.createElement("p");
   preco.className = "preco";
-  preco.textContent = produto.preco.toLocaleString(
+  preco.textContent = servico.preco.toLocaleString(
     "pt-BR",
     { style: "currency", currency: "BRL" }
   );
@@ -43,22 +27,21 @@ function criarCard(produto) {
   const botao = document.createElement("button");
   botao.type = "button";
   botao.textContent = "Ver detalhes";
-
   botao.addEventListener("click", function() {
-    alert("Produto: " + produto.nome);
+    alert("Serviço: " + servico.nome);
   });
 
   card.append(imagem, nome, preco, botao);
   return card;
 }
 
-// Exibe cada card no catálogo
-function mostrarProdutos() {
+// Exibe cada card na página
+function mostrarServicos() {
   const lista = document.getElementById("lista-produtos");
 
-  produtos.forEach(function(produto) {
-    lista.appendChild(criarCard(produto));
+  servicos.forEach(function(servico) {
+    lista.appendChild(criarCard(servico));
   });
 }
 
-mostrarProdutos();
+mostrarServicos();
