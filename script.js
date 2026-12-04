@@ -1,23 +1,23 @@
 const produtos = [
   {
-    nome: "Notebook",
-    preco: 3500,
-    imagem: "imagens/notebook.jpg"
-  },
-  {
-    nome: "Mouse",
-    preco: 120,
-    imagem: "imagens/mouse.jpg"
-  },
-  {
-    nome: "Teclado",
-    preco: 250,
-    imagem: "imagens/teclado.jpg"
-  },
-  {
-    nome: "Fone de Ouvido",
+    nome: "Bola de Basquete",
     preco: 180,
-    imagem: "imagens/fone.jpg"
+    imagem: "imagens/bola.jpg"
+  },
+  {
+    nome: "Tênis de Basquete",
+    preco: 550,
+    imagem: "imagens/tenis.jpg"
+  },
+  {
+    nome: "Camisa Regata",
+    preco: 130,
+    imagem: "imagens/camisa.jpg"
+  },
+  {
+    nome: "Cesta de Basquete",
+    preco: 320,
+    imagem: "imagens/cesta.jpg"
   }
 ];
 
@@ -54,13 +54,10 @@ function criarCard(produto) {
 
 // Exibe cada card no catálogo
 function mostrarProdutos() {
-  const lista = document.getElementById(
-    "lista-produtos"
-  );
+  const lista = document.getElementById("lista-produtos");
 
   produtos.forEach(function(produto) {
-    const card = criarCard(produto);
-    lista.appendChild(card);
+    lista.appendChild(criarCard(produto));
   });
 }
 

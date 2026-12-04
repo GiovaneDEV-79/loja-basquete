@@ -3,12 +3,12 @@
 }
 body {
   margin: 0;
-  font-family: Arial, sans-serif;
-  background-color: #f4f6f8;
+  font-family: Verdana, sans-serif;
+  background-color: #1c1c1c;
   color: #222;
 }
 header {
-  background-color: #1565c0;
+  background-color: #e65100;
   color: white;
   text-align: center;
   padding: 25px;
@@ -20,17 +20,17 @@ main {
 }
 .catalogo h2 {
   text-align: center;
+  color: white;
 }
 #lista-produtos {
   display: grid;
-  grid-template-columns:
-    repeat(auto-fit, minmax(220px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
   gap: 20px;
   margin-top: 25px;
 }
 .card {
   background: white;
-  border: 1px solid #ddd;
+  border: 2px solid #e65100;
   border-radius: 10px;
   padding: 15px;
   text-align: center;
@@ -44,23 +44,24 @@ main {
   margin: 12px 0;
 }
 .preco {
-  color: #1565c0;
+  color: #e65100;
   font-size: 20px;
   font-weight: bold;
 }
 .card button {
   padding: 10px 15px;
-  background: #1565c0;
+  background: #e65100;
   color: white;
   border: none;
   border-radius: 5px;
   cursor: pointer;
 }
 .card button:hover {
-  background: #0d47a1;
+  background: #bf360c;
 }
 footer {
   text-align: center;
   padding: 20px;
-  background: #e4e8ed;
+  background: #e65100;
+  color: white;
 }
